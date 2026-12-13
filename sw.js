@@ -1,4 +1,4 @@
-const CACHE = 'puzzleprint-v11';
+const CACHE = 'puzzleprint-v12';
 const ASSETS = ['./', 'index.html', 'help.html', 'help-1.jpg', 'help-2.jpg', 'help-3.jpg', 'privacy.html', 'style.css', 'app.js', 'rate.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-512-maskable.png'];
 
 self.addEventListener('install', (e) => {
